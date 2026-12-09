@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10151e">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Sign in · Aftertone</title>
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/account/signin.css">
+  <script type="module" src="/account/signin.js"></script>
+</head>
+<body class="auth-entry">
+  <main class="auth-card">
+    <div class="auth-brand"><img src="/assets/mark.svg" width="40" height="40" alt=""><span>aftertone<span class="auth-accent">.</span></span></div>
+    <h1 id="auth-heading">Sign in to Aftertone</h1>
+    <p class="auth-description" id="auth-description">Enter your email to open your music library.</p>
+
+    <form class="auth-actions auth-form" id="auth-email-form" method="post">
+      <label for="auth-email">Email address</label>
+      <input id="auth-email" type="email" autocomplete="email" inputmode="email" autocapitalize="none" spellcheck="false" maxlength="254" required>
+      <button type="submit" class="auth-button" id="auth-continue" disabled>Continue</button>
+    </form>
+
+    <form class="auth-actions auth-form" id="auth-code-form" method="post" hidden>
+      <label for="auth-code">6-digit code</label>
+      <input id="auth-code" class="auth-code" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" maxlength="6" required>
+      <button type="submit" class="auth-button" id="auth-verify" disabled>Verify code</button>
+      <div class="auth-links">
+        <button type="button" class="auth-link" id="auth-resend">Resend code</button>
+        <button type="button" class="auth-link" id="auth-change">Change email</button>
+      </div>
+    </form>
+
+    <p class="auth-status" id="auth-status" role="status" aria-live="polite" hidden></p>
+    <button type="button" class="auth-link auth-retry" id="auth-retry" hidden>Try again</button>
+    <noscript><p class="auth-status">Enable JavaScript to request and verify your sign-in code.</p></noscript>
+
+    <section class="auth-alternative" id="auth-alternative" aria-label="Sign-in alternatives" hidden>
+      <p class="auth-divider"><span>or</span></p>
+      <div class="auth-google" id="google-signin" hidden></div>
+      <a class="auth-button auth-secondary" id="auth-open" href="/account/signin" target="_blank" rel="noopener noreferrer" hidden>Open Aftertone to use Google</a>
+      <p class="auth-status" id="auth-google-status" role="status" hidden></p>
+    </section>
+
+    <p class="auth-switch" id="auth-switch"><span id="auth-switch-copy">New to Aftertone?</span> <a class="auth-link" id="auth-switch-link" href="/account/signup">Sign up</a></p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "aftertone-listening-room",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs && node dev.mjs",
+    "test": "node --test auth/*.test.mjs"
+  },
+  "dependencies": {
+    "esbuild": "0.28.2",
+    "jose": "6.3.0"
+  }
+}

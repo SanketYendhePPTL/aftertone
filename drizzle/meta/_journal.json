@@ -1,0 +1,9 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    { "idx": 0, "version": "6", "when": 1735689600000, "tag": "0000_library", "breakpoints": false },
+    { "idx": 1, "version": "6", "when": 1796724882000, "tag": "0001_google_auth", "breakpoints": true },
+    { "idx": 2, "version": "6", "when": 1796724883000, "tag": "0002_email_auth", "breakpoints": true }
+  ]
+}
